@@ -72,6 +72,16 @@ addTaskBtn.addEventListener('click', () => {
     completed: false
   }
   */
+  const taskText = taskInput.value.trim();
+  if (taskText === '') {
+    alert('Por favor, insira uma tarefa.');
+    return;
+  }
+  const newTask = {
+    text: taskText,
+    completed: false
+  };
+  tasks.push(newTask); 
 
 
   taskInput.value = '';
